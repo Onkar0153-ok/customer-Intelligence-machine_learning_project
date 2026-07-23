@@ -234,22 +234,6 @@ POST /predict
 
 ---
 
-## 📸 API Documentation
-
-The project provides interactive API documentation using Swagger UI.
-
-### Swagger Home
-
-<p align="center">
-  <img src="assets/swagger-home.png" width="900">
-</p>
-
-### Prediction Endpoint
-
-<p align="center">
-  <img src="assets/swagger-predict.png" width="900">
-</p>
-
 ## 📈 Business Value
 
 Customer segmentation enables businesses to:
@@ -296,8 +280,8 @@ This project demonstrates the complete workflow of building and deploying a mach
 
 Computer Engineering Student | Aspiring Machine Learning Engineer
 
-- GitHub: https://github.com/<your-username>
-- LinkedIn: https://linkedin.com/in/<your-profile>
+- GitHub: https://github.com/Onkar0153-ok/<your-username>
+- LinkedIn: linkedin.com/in/onkar-kurhade-867495352/<your-profile>
 
 ---
 
